@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Restaurante Los Mejores Sabores</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="mi proyecto.css">
+</head>
+
+<body>
+
+    
+    <header class="site-header">
+
+        <a href="pajina1.html" class="site-logo" aria-label="Ir al inicio">
+        </a>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+            <a href="pajina1.html">Inicio</a>
+            <a href="mi proyecto.html">Menú</a>
+            <a href="#">Contacto</a>
+        </nav>
+
+        <div class="header-actions">
+
+            <button type="button" aria-label="Buscar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <button type="button" aria-label="Ver carrito">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        
+        <section class="restaurant-hero">
+
+            <div class="restaurant-hero__content">
+
+                <h1>Restaurante Los Mejores Sabores</h1>
+
+                <div class="restaurant-hero__actions">
+
+                    <a href="#platos-populares" class="hero-btn hero-btn--primary">
+                        Ver menú
+                    </a>
+
+                    <a href="#contacto" class="hero-btn hero-btn--secondary">
+                        Reservar mesa
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        
+        <section class="food-categories">
+
+            <h2>Categorías</h2>
+
+            <div class="food-categories__grid">
+
+                <article class="category-item">
+                    <img src="fritas50.jpg" alt="Papas fritas">
+                    <h3>Papas fritas</h3>
+                </article>
+
+                <article class="category-item">
+                    <img src="pollo solo 80.jpg" alt="Pollo asado">
+                    <h3>Pollo asado</h3>
+                </article>
+
+                <article class="category-item">
+                    <img src="pastel70.jpg" alt="Pastel">
+                    <h3>Pastel</h3>
+                </article>
+
+                <article class="category-item">
+                    <img src="trago60.jpg" alt="Copa de vino">
+                    <h3>Copa de vino</h3>
+                </article>
+
+            </div>
+
+        </section>
+
+        
+        <section class="popular-products" id="platos-populares">
+
+            <header class="popular-products__header">
+                <h2>Platos populares</h2>
+            </header>
+
+            <div class="popular-products__grid">
+
+                <!-- Producto 1 -->
+                <article class="popular-card">
+
+                    <div class="popular-card__image">
+                        <img src="pollo a la brasa30.jpg" alt="Pollo a la brasa peruano">
+
+                        <button type="button"
+                            class="popular-card__favorite"
+                            aria-label="Agregar pollo a la brasa a favoritos">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+                    </div>
+
+                    <div class="popular-card__content">
+
+                        <h3>Pollo a la brasa peruano</h3>
+
+                        <span class="popular-card__price">
+                            S/ 22.00
+                        </span>
+
+                        <div class="popular-card__rating"
+                            aria-label="Calificación de tres estrellas">
+
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+
+                        </div>
+
+                        <div class="popular-card__footer">
+
+                            <span class="popular-card__heat">
+                                <i class="fa-solid fa-fire"></i>
+                                Heat
+                            </span>
+
+                            <button type="button"
+                                class="popular-card__cart"
+                                aria-label="Agregar pollo a la brasa al carrito">
+
+                                <i class="fa-solid fa-cart-shopping"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                
+                <article class="popular-card">
+
+                    <div class="popular-card__image">
+                        <img src="pizzas 20.jpg" alt="Pizza napolitana">
+
+                        <button type="button"
+                            class="popular-card__favorite"
+                            aria-label="Agregar pizza napolitana a favoritos">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+                    </div>
+
+                    <div class="popular-card__content">
+
+                        <h3>Pizza napolitana</h3>
+
+                        <span class="popular-card__price">
+                            S/ 20.00
+                        </span>
+
+                        <div class="popular-card__rating"
+                            aria-label="Calificación de tres estrellas">
+
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+
+                        </div>
+
+                        <div class="popular-card__footer">
+
+                            <span class="popular-card__heat">
+                                <i class="fa-solid fa-fire"></i>
+                                Heat
+                            </span>
+
+                            <button type="button"
+                                class="popular-card__cart"
+                                aria-label="Agregar pizza napolitana al carrito">
+
+                                <i class="fa-solid fa-cart-shopping"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                
+                <article class="popular-card">
+
+                    <div class="popular-card__image">
+                        <img src="psg99.jpg" alt="Hamburguesa especial">
+
+                        <button type="button"
+                            class="popular-card__favorite"
+                            aria-label="Agregar hamburguesa especial a favoritos">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+                    </div>
+
+                    <div class="popular-card__content">
+
+                        <h3>Hamburguesa especial</h3>
+
+                        <span class="popular-card__price">
+                            S/ 10.00
+                        </span>
+
+                        <div class="popular-card__rating"
+                            aria-label="Calificación de tres estrellas">
+
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+
+                        </div>
+
+                        <div class="popular-card__footer">
+
+                            <span class="popular-card__heat">
+                                <i class="fa-solid fa-fire"></i>
+                                Heat
+                            </span>
+
+                            <button type="button"
+                                class="popular-card__cart"
+                                aria-label="Agregar hamburguesa especial al carrito">
+
+                                <i class="fa-solid fa-cart-shopping"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                
+                <article class="popular-card">
+
+                    <div class="popular-card__image">
+                        <img src="fc26.jpg" alt="Plato mexicano">
+
+                        <button type="button"
+                            class="popular-card__favorite"
+                            aria-label="Agregar plato mexicano a favoritos">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+                    </div>
+
+                    <div class="popular-card__content">
+
+                        <h3>Plato mexicano</h3>
+
+                        <span class="popular-card__price">
+                            S/ 15.00
+                        </span>
+
+                        <div class="popular-card__rating"
+                            aria-label="Calificación de tres estrellas">
+
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+
+                        </div>
+
+                        <div class="popular-card__footer">
+
+                            <span class="popular-card__heat">
+                                <i class="fa-solid fa-fire"></i>
+                                Heat
+                            </span>
+
+                            <button type="button"
+                                class="popular-card__cart"
+                                aria-label="Agregar plato mexicano al carrito">
+
+                                <i class="fa-solid fa-cart-shopping"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="featured-menu">
+
+        
+            <div class="featured-menu__products">
+
+                
+                <article class="featured-product">
+
+                    <img
+                        class="featured-product__image"
+                        src="queque30.jpg"
+                        alt="Queque de frutas">
+
+                    <div class="featured-product__content">
+
+                        <h3>Queque de frutas</h3>
+
+                        <span class="featured-product__price">
+                            S/ 18.90
+                        </span>
+
+                        <span class="featured-product__heat">
+                            <i class="fa-solid fa-fire"></i>
+                            Heat
+                        </span>
+
+                    </div>
+
+                </article>
+
+                
+                <article class="featured-product">
+
+                    <img
+                        class="featured-product__image"
+                        src="arsenal10.jpg"
+                        alt="Chile picante">
+
+                    <div class="featured-product__content">
+
+                        <h3>Chile picante</h3>
+
+                        <span class="featured-product__price">
+                            S/ 28.00
+                        </span>
+
+                        <span class="featured-product__heat">
+                            <i class="fa-solid fa-fire"></i>
+                            Heat
+                        </span>
+
+                    </div>
+
+                </article>
+
+                
+                <article class="featured-product featured-product--image-only">
+
+                    <img
+                        class="featured-product__image"
+                        src="palta9000.jpg"
+                        alt="Plato preparado con palta">
+
+                </article>
+
+                <!-- Card 4 -->
+                <article class="featured-product">
+
+                    <img
+                        class="featured-product__image"
+                        src="selva100.jpg"
+                        alt="Plato de la selva peruana">
+
+                    <div class="featured-product__content">
+
+                        <h3>Plato de la selva peruana</h3>
+
+                        <span class="featured-product__price">
+                            S/ 38.00
+                        </span>
+
+                        <div class="featured-product__rating"
+                            aria-label="Calificación de tres estrellas">
+
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+
+                        </div>
+
+                        <span class="featured-product__heat">
+                            <i class="fa-solid fa-fire"></i>
+                            Heat
+                        </span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            
+            <div class="featured-menu__aside">
+
+                
+                <article class="special-offer">
+
+                    <h2>Oferta especial</h2>
+
+                    <p>
+                        Disfruta de un 20 % de descuento en tu primer pedido.
+                    </p>
+
+                    <p>
+                        Regístrate para obtener nuestros beneficios.
+                    </p>
+
+                </article>
+
+                
+                <article class="chef-specialty">
+
+                    <header class="chef-specialty__header">
+                        <h2>Especialidad del chef</h2>
+                    </header>
+
+                    <div class="chef-specialty__content">
+
+                        <img
+                            src="universo 12300.jpg"
+                            alt="Ratatouille, especialidad del chef">
+
+                        <p>
+                            El ratatouille es un guiso tradicional originario
+                            de la región de Provenza, al sureste de Francia.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    
+    <footer class="site-footer" id="contacto">
+
+        <address class="footer-contact">
+
+            <i class="fa-solid fa-phone"></i>
+
+            <a href="tel:777888999">
+                777 888 999
+            </a>
+
+        </address>
+
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,402 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #e7e7e7;
+}
+
+.site-header {
+    background: #000000;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.main-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+}
+
+.header-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.header-actions button {
+    background: none;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.restaurant-hero {
+    height: 280px;
+    background-image: url("fondos comida.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    color: #ffffff;
+}
+
+.restaurant-hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.restaurant-hero__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.restaurant-hero__actions {
+    display: flex;
+    gap: 10px;
+}
+
+.hero-btn {
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+.hero-btn--primary {
+    background: #ffffff;
+    color: #000000;
+}
+
+.hero-btn--secondary {
+    background: #d32f2f;
+    color: #ffffff;
+}
+
+.food-categories {
+    background: #ffffff;
+    text-align: center;
+    padding: 30px;
+}
+
+.food-categories__grid {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.category-item img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.category-item h3 {
+    margin-top: 8px;
+    font-size: 14px;
+}
+.popular-products {
+    padding-top: 30px;
+}
+
+.popular-products__header {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.popular-products__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+.popular-card {
+    width: 100%;
+    height: 100%;
+    background: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.popular-card__image {
+    position: relative;
+}
+
+.popular-card__image img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.popular-card__favorite {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #ffffff;
+    border: none;
+    border-radius: 50%;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.popular-card__content {
+    padding: 10px;
+}
+
+.popular-card__content h3 {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.popular-card__price {
+    display: block;
+    padding: 5px 0;
+    font-weight: bold;
+    color: #000000;
+}
+
+.popular-card__rating {
+    color: orange;
+    padding: 5px 0;
+}
+
+.popular-card__footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.popular-card__heat {
+    font-weight: bold;
+}
+
+.popular-card__cart {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.featured-menu {
+    width: 95%;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: stretch;
+}
+
+.featured-menu__products {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.featured-product {
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.featured-product__image {
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+}
+
+.featured-product__content {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.featured-product__content h3 {
+    font-size: 16px;
+}
+
+.featured-product__price {
+    font-weight: bold;
+}
+
+.featured-product__rating {
+    color: orange;
+}
+
+.featured-product__heat {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: bold;
+}
+
+.featured-product--image-only .featured-product__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.featured-menu__aside {
+    display: grid;
+    gap: 20px;
+}
+
+.special-offer,
+.chef-specialty__header,
+.chef-specialty__content {
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.special-offer {
+    padding: 22px;
+}
+
+.special-offer h2 {
+    margin-bottom: 10px;
+}
+
+.chef-specialty {
+    display: grid;
+    gap: 14px;
+}
+
+.chef-specialty__header {
+    padding: 20px;
+}
+
+.chef-specialty__content {
+    padding: 14px;
+}
+
+.chef-specialty__content img {
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.chef-specialty__content p {
+    margin: 12px 4px 4px;
+    line-height: 1.5;
+}
+
+.site-footer {
+    background: #000000;
+    color: #ffffff;
+    padding: 20px;
+    text-align: right;
+    font-size: 18px;
+}
+
+.footer-contact {
+    font-style: normal;
+}
+
+.footer-contact a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+@media (max-width: 900px) {
+
+    .popular-products__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .featured-menu {
+        grid-template-columns: 1fr;
+    }
+
+    .restaurant-hero h1 {
+        font-size: 30px;
+    }
+
+}
+
+
+
+
+@media (max-width: 600px) {
+
+    .site-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .main-nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .restaurant-hero {
+        height: auto;
+        min-height: 280px;
+        padding: 20px;
+    }
+
+    .restaurant-hero h1 {
+        font-size: 24px;
+    }
+
+    .restaurant-hero__actions {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .popular-products__grid {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .food-categories__grid {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .featured-menu__products {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    .featured-product {
+        height: auto;
+    }
+
+    .featured-product__image {
+        height: 200px;
+    }
+
+    .featured-product--image-only {
+        height: 320px;
+    }
+
+    .featured-product--image-only .featured-product__image {
+        height: 100%;
+    }
+
+    .chef-specialty__content img {
+        height: 280px;
+    }
+
+}

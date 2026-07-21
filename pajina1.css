@@ -1,0 +1,210 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#09111d;
+    color:rgb(241, 240, 237);
+}
+
+header{
+
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 0;
+
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+}
+
+nav a{
+    color:rgb(243, 225, 225);
+    text-decoration:none;
+    margin:0 18px;
+    transition:.3s;
+
+}
+
+nav a:hover,
+nav .activo{
+
+    color:#ff9800;
+
+}
+
+.iconos i{
+
+    margin-left:18px;
+    cursor:pointer;
+
+}
+
+.hero{
+
+    width:90%;
+    margin:auto;
+    min-height:80vh;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+.texto{
+
+    width:45%;
+
+}
+
+.texto h1{
+
+    font-size:60px;
+    line-height:75px;
+    margin-bottom:20px;
+
+}
+
+.texto p{
+
+    color:#cfcfcf;
+    margin-bottom:35px;
+    line-height:28px;
+
+}
+
+.botones{
+
+    display:flex;
+    gap:15px;
+
+}
+
+.btn1{
+
+    background:#ff9800;
+    color:white;
+    text-decoration:none;
+    padding:14px 30px;
+    border-radius:30px;
+    font-weight:bold;
+
+}
+
+.btn2{
+
+    border:2px solid #ff9800;
+    color:#ff9800;
+    text-decoration:none;
+    padding:14px 30px;
+    border-radius:30px;
+    font-weight:bold;
+
+}
+
+.btn1:hover{
+
+    background:#ffb300;
+
+}
+
+.btn2:hover{
+
+    background:#ff9800;
+    color:white;
+
+}
+
+.imagen{
+
+    width:50%;
+    text-align:center;
+
+}
+
+.imagen img{
+
+    width:90%;
+    max-width:650px;
+
+}
+
+.mini-galeria{
+
+    width:90%;
+    margin:20px auto 50px;
+
+    display:flex;
+    gap:20px;
+
+}
+
+.mini-galeria img{
+
+    width:120px;
+    height:90px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    border:3px solid transparent;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+.mini-galeria img:hover{
+
+    border-color:#ff9800;
+    transform:scale(1.08);
+
+}
+
+@media(max-width:900px){
+
+.hero{
+
+flex-direction:column;
+text-align:center;
+
+}
+
+.texto{
+
+width:100%;
+margin-bottom:40px;
+
+}
+
+.imagen{
+
+width:100%;
+
+}
+
+.texto h1{
+
+font-size:42px;
+line-height:55px;
+
+}
+
+.botones{
+
+justify-content:center;
+
+}
+
+}
